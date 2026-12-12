@@ -1,2 +1,2 @@
 # W-azuzu
-code luau
+Code Roblox
