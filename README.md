@@ -1,0 +1,2 @@
+# W-azuzu
+code luau
